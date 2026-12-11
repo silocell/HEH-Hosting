@@ -16,7 +16,7 @@
   function draw(v, more, u) {
     document.title = v.title + " - Launchpad Videos";
     $("main").innerHTML = '<div class="watch"><div>' + (v.hidden ? '<p class="note">This video was reported, so it\'s hidden from everyone else until an admin checks it.</p>' : "") +
-      '<div class="player">' + (u[v.path] ? '<video controls playsinline autoplay src="' + esc(u[v.path]) + '"></video>' : '<p style="color:#FDFCF9">Couldn\'t load the video.</p>') + "</div>" +
+      '<div class="player">' + (u[v.path] ? '<video controls playsinline autoplay src="' + esc(u[v.path]) + '"></video>' : '<p style="color:#FBFBFB">Couldn\'t load the video.</p>') + "</div>" +
       '<div class="meta"><h1>' + esc(v.title) + '</h1><div class="row"><span>' + esc(v.by) + " · " + v.views + " views · " + H.ago(v.at) + "</span><span class=\"sp\"></span>" +
       (v.mine ? '<button type="button" class="pill" id="vis">' + (v.shown ? "👥 Everyone can watch" : "🔒 Just for you") + '</button><button type="button" class="pill" id="del">🗑 Delete</button>'
         : '<button type="button" class="pill" id="like" aria-pressed="' + !!v.liked + '">❤️ <span>' + v.likes + '</span></button><button type="button" class="pill" id="rep">🚩 Report</button>') + "</div>" +
