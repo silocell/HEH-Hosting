@@ -48,7 +48,7 @@
         if (v !== "" && !(Array.isArray(v) && !v.length)) ans[q.id] = v;
         else if (q.required && !missing) missing = q;
       });
-      if (missing) { var c = fm.querySelector('[data-q="' + missing.id + '"]'); c.scrollIntoView({ block: "center", behavior: "smooth" }); c.style.borderColor = "#dc2626"; Office.toast("Please answer: " + (missing.q || "this question"), true); return; }
+      if (missing) { var c = fm.querySelector('[data-q="' + missing.id + '"]'); c.scrollIntoView({ block: "center", behavior: "smooth" }); c.style.borderColor = "#D4442E"; Office.toast("Please answer: " + (missing.q || "this question"), true); return; }
       var btn = $("sendBtn"); btn.disabled = true; btn.textContent = "Sending…";
       H.sb.rpc("submit_form", { fid: f.id, ans: ans }).then(function (r) {
         if (r.error) { btn.disabled = false; btn.textContent = "Send"; Office.toast(r.error.message, true); return; }

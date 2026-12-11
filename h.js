@@ -52,7 +52,7 @@
       '<div class="kind" hidden><label>Post it as</label><div class="who"><label><input type="radio" name="k" value="short"> 📱 A Short <small style="font-weight:400;color:var(--soft)">- in the swipe-up Shorts feed</small></label><label><input type="radio" name="k" value="video"> 🎬 A video <small style="font-weight:400;color:var(--soft)">- in Videos</small></label></div></div><p class="kindnote" hidden style="color:var(--soft);font-size:.86rem;margin:0"></p>' +
       '<label>Who can watch it</label><div class="who"><label><input type="radio" name="w" value="1" checked> Everyone on the Launchpad</label><label><input type="radio" name="w" value="0"> Just me</label></div>' +
       '<p class="rules">Only post videos that are kind and OK for school. Don\'t show anyone who hasn\'t said yes. Anyone can report a video, and a reported video is hidden until an admin checks it.</p>' +
-      '<p class="of-err" role="alert" style="color:#dc2626"></p><p class="of-where" id="pstep"></p><div class="prog2" hidden><div></div></div><div class="of-new"><button type="submit" class="of-btn">Post it</button></div></form>';
+      '<p class="of-err" role="alert" style="color:#D4442E"></p><p class="of-where" id="pstep"></p><div class="prog2" hidden><div></div></div><div class="of-new"><button type="submit" class="of-btn">Post it</button></div></form>';
     document.body.appendChild(d); d.showModal();
     var fm = d.querySelector("form"), vid = d.querySelector("video"), secs = 0;
     fm.file.onchange = function () {
